@@ -4,7 +4,7 @@
 #  Author: Hari Sekhon
 #  Date: 2025-02-03 01:16:52 +0700 (Mon, 03 Feb 2025)
 #
-#  https///github.com/HariSekhon/Packer
+#  https://github.com/HariSekhon/Packer
 #
 #  License: see accompanying Hari Sekhon LICENSE file
 #
