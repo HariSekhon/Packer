@@ -96,7 +96,8 @@ source "qemu" "ubuntu" {
     # spice-app isn't respected despite doc https://www.qemu.org/docs/master/system/invocation.html#hxtool-3
     # packer-builder-qemu plugin: Qemu stderr: qemu-system-x86_64: -display spice-app: Parameter 'type' does not accept value 'spice-app'
     #["-display", "spice-app"],
-    #["-display", "cocoa"],  # Mac only
+    #["-display", "cocoa"],  # Mac only - XXX: required to automatically launch VNC Viewer as per https://github.com/hashicorp/packer-plugin-qemu/issues/144
+    #["-display", "sdl"],
     #["-display", "vnc:0"],  # starts VNC by default, but doesn't launch user's vncviewer - ubuntu-x86_64.qemu.pkr.hcl
   ]
   # Only on ARM Macs
